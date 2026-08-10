@@ -7,7 +7,7 @@ Institute for Intelligent Computing, Alibaba Group
 
 <a href='https://humanaigc.github.io/emote-portrait-alive/'><img src='https://img.shields.io/badge/Project-Page-Green'></a>
 <a href='https://arxiv.org/abs/2402.17485'><img src='https://img.shields.io/badge/Paper-Arxiv-red'></a>
-[![YouTube](https://badges.aleen42.com/src/youtube.svg)](https://youtu.be/VlJ71kzcn9Y)
+[![YouTube](https://badges.aleen42.com/src/youtube.svg)](https://youtu.be/da7hWlccpxw)
 
 ![pipeline](content/intro.png)
  
