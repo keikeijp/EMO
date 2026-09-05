@@ -1,0 +1,10 @@
+# 実データ（買った企業リスト・自社の実数字）はコミットしない
+data/*.csv
+!data/sample_companies.csv
+vault/30_Market/companies/*.md
+!vault/30_Market/companies/_index.md
+vault/**/*.private.md
+context*.md
+vault/40_Ideas/_ranking.md
+.obsidian/
+__pycache__/
