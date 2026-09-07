@@ -1,0 +1,31 @@
+{
+  "name": "context-mode",
+  "version": "0.1.0",
+  "description": "MCP server that keeps tool output out of the model's context window: commands run confined, full output lands in a local store, the model gets a digest plus a searchable handle.",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "context-mode": "dist/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "prepare": "npm run build",
+    "start": "node dist/index.js",
+    "test": "npm run build && node --test test/*.test.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.30.0",
+    "zod": "^3.25.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.0"
+  }
+}
