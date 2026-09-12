@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>触れるディテール、30。</title>
+<meta name="description" content="金属・ガラス・ホログラム・光の反射。触って動かせる30種類のUIパーツ。">
+<meta name="color-scheme" content="light">
+<link rel="stylesheet" href="css/styles.css">
+<link rel="stylesheet" href="css/parts.css">
+</head>
+<body>
+<header class="hero">
+  <div class="hero-inner">
+    <p class="eyebrow"><span class="dot"></span>Tactile Details / 30 interactive parts</p>
+    <h1>触れるディテール、<span class="num">30</span>。</h1>
+    <p class="lead">金属、ガラス、ホログラム、光の反射。<br class="sp">触った瞬間の気持ちよさを、30の部品に。</p>
+  </div>
+</header>
+
+<nav class="filters" aria-label="カテゴリー絞り込み">
+  <div class="filters-inner" role="tablist">
+    <button class="chip is-active" role="tab" aria-selected="true" data-cat="all">すべて<span class="count"></span></button>
+    <button class="chip" role="tab" aria-selected="false" data-cat="texture">質感<span class="count"></span></button>
+    <button class="chip" role="tab" aria-selected="false" data-cat="control">操作<span class="count"></span></button>
+    <button class="chip" role="tab" aria-selected="false" data-cat="nav">ナビ<span class="count"></span></button>
+    <button class="chip" role="tab" aria-selected="false" data-cat="info">情報<span class="count"></span></button>
+    <button class="chip" role="tab" aria-selected="false" data-cat="feedback">反応<span class="count"></span></button>
+    <span class="chip-glider" aria-hidden="true"></span>
+  </div>
+</nav>
+
+<main id="grid" class="grid" aria-live="polite"></main>
+
+<footer class="foot">
+  <p>すべてローカルのデモ状態で動作します。ドラッグ・ホバー・長押し・キーボード・タッチに対応。動きを減らす設定を尊重します。</p>
+</footer>
+
+<dialog id="modal" class="modal" aria-labelledby="modal-title">
+  <div class="modal-frame">
+    <header class="modal-head">
+      <div class="modal-meta">
+        <span class="modal-num" id="modal-num">01</span>
+        <div>
+          <h2 id="modal-title">—</h2>
+          <p id="modal-desc" class="modal-desc">—</p>
+        </div>
+      </div>
+      <div class="modal-actions">
+        <button class="ibtn" id="modal-prev" aria-label="前のパーツ">←</button>
+        <button class="ibtn" id="modal-next" aria-label="次のパーツ">→</button>
+        <button class="ibtn" id="modal-reset" aria-label="リセット">↺</button>
+        <button class="ibtn" id="modal-close" aria-label="閉じる">✕</button>
+      </div>
+    </header>
+    <div class="modal-stage" id="modal-stage"></div>
+    <p class="modal-hint" id="modal-hint"></p>
+  </div>
+</dialog>
+
+<script src="js/core.js"></script>
+<script src="js/parts/texture.js"></script>
+<script src="js/parts/control.js"></script>
+<script src="js/parts/nav.js"></script>
+<script src="js/parts/info.js"></script>
+<script src="js/parts/feedback.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

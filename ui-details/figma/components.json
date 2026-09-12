@@ -1,0 +1,647 @@
+{
+  "title": "触れるディテール、30。",
+  "palette": {
+    "paper": "#ffffff",
+    "light grey": "#f7f8fa",
+    "charcoal": "#1b1e23",
+    "ink": "#14161a",
+    "cobalt": "#1a4dff",
+    "cobalt 2": "#4d78ff",
+    "orange": "#ff6a1a",
+    "lime": "#c6ff2e",
+    "lime 2": "#9ee600",
+    "chrome hi/mid/lo": "#f4f5f7 / #a9aeb6 / #7f858e"
+  },
+  "components": [
+    {
+      "num": "01",
+      "id": "chrome-dial",
+      "name": "クローム・ダイヤル",
+      "en": "Chrome Dial",
+      "category": "質感",
+      "stage": "dark",
+      "states": [
+        "35%",
+        "80%"
+      ],
+      "colors": [
+        "chrome",
+        "cobalt2",
+        "lime"
+      ],
+      "files": [
+        "svg/01-chrome-dial--a.svg",
+        "svg/01-chrome-dial--b.svg"
+      ]
+    },
+    {
+      "num": "02",
+      "id": "metal-toggle",
+      "name": "メタル・トグル",
+      "en": "Metal Toggle",
+      "category": "質感",
+      "stage": "dark",
+      "states": [
+        "OFF",
+        "ON"
+      ],
+      "colors": [
+        "chrome",
+        "cobalt",
+        "lime"
+      ],
+      "files": [
+        "svg/02-metal-toggle--a.svg",
+        "svg/02-metal-toggle--b.svg"
+      ]
+    },
+    {
+      "num": "03",
+      "id": "holo-card",
+      "name": "ホログラム・カード",
+      "en": "Holographic Card",
+      "category": "質感",
+      "stage": "dark",
+      "states": [
+        "rest",
+        "tilt"
+      ],
+      "colors": [
+        "charcoal",
+        "foil",
+        "gold"
+      ],
+      "files": [
+        "svg/03-holo-card--a.svg",
+        "svg/03-holo-card--b.svg"
+      ]
+    },
+    {
+      "num": "04",
+      "id": "peel-ticket",
+      "name": "ピール・チケット",
+      "en": "Peel Ticket",
+      "category": "質感",
+      "stage": "light",
+      "states": [
+        "flat",
+        "peeled"
+      ],
+      "colors": [
+        "paper",
+        "cobalt",
+        "orange"
+      ],
+      "files": [
+        "svg/04-peel-ticket--a.svg",
+        "svg/04-peel-ticket--b.svg"
+      ]
+    },
+    {
+      "num": "05",
+      "id": "liquid-tab",
+      "name": "リキッド・タブ",
+      "en": "Liquid Tab",
+      "category": "質感",
+      "stage": "dark",
+      "states": [
+        "tab 1",
+        "tab 3 (moving)"
+      ],
+      "colors": [
+        "glass",
+        "cobalt",
+        "lime"
+      ],
+      "files": [
+        "svg/05-liquid-tab--a.svg",
+        "svg/05-liquid-tab--b.svg"
+      ]
+    },
+    {
+      "num": "06",
+      "id": "edge-light",
+      "name": "エッジ・ライト",
+      "en": "Edge Light",
+      "category": "質感",
+      "stage": "dark",
+      "states": [
+        "orbit",
+        "flare"
+      ],
+      "colors": [
+        "panel",
+        "cobalt",
+        "lime"
+      ],
+      "files": [
+        "svg/06-edge-light--a.svg",
+        "svg/06-edge-light--b.svg"
+      ]
+    },
+    {
+      "num": "07",
+      "id": "spring-slider",
+      "name": "スプリング・スライダー",
+      "en": "Spring Slider",
+      "category": "操作",
+      "stage": "dark",
+      "states": [
+        "40",
+        "75"
+      ],
+      "colors": [
+        "chrome",
+        "cobalt"
+      ],
+      "files": [
+        "svg/07-spring-slider--a.svg",
+        "svg/07-spring-slider--b.svg"
+      ]
+    },
+    {
+      "num": "08",
+      "id": "pressure-button",
+      "name": "プレッシャー・ボタン",
+      "en": "Pressure Button",
+      "category": "操作",
+      "stage": "light",
+      "states": [
+        "up",
+        "pressed"
+      ],
+      "colors": [
+        "paper",
+        "grey",
+        "cobalt"
+      ],
+      "files": [
+        "svg/08-pressure-button--a.svg",
+        "svg/08-pressure-button--b.svg"
+      ]
+    },
+    {
+      "num": "09",
+      "id": "slide-to-send",
+      "name": "スライド・トゥ・センド",
+      "en": "Slide to Send",
+      "category": "操作",
+      "stage": "dark",
+      "states": [
+        "idle",
+        "sent"
+      ],
+      "colors": [
+        "chrome",
+        "cobalt",
+        "lime"
+      ],
+      "files": [
+        "svg/09-slide-to-send--a.svg",
+        "svg/09-slide-to-send--b.svg"
+      ]
+    },
+    {
+      "num": "10",
+      "id": "magnetic-button",
+      "name": "マグネティック・ボタン",
+      "en": "Magnetic Button",
+      "category": "操作",
+      "stage": "dark",
+      "states": [
+        "rest",
+        "attracted"
+      ],
+      "colors": [
+        "cobalt",
+        "lime"
+      ],
+      "files": [
+        "svg/10-magnetic-button--a.svg",
+        "svg/10-magnetic-button--b.svg"
+      ]
+    },
+    {
+      "num": "11",
+      "id": "shutter-toggle",
+      "name": "シャッター・トグル",
+      "en": "Shutter Toggle",
+      "category": "操作",
+      "stage": "dark",
+      "states": [
+        "open",
+        "closed"
+      ],
+      "colors": [
+        "metal",
+        "cobalt"
+      ],
+      "files": [
+        "svg/11-shutter-toggle--a.svg",
+        "svg/11-shutter-toggle--b.svg"
+      ]
+    },
+    {
+      "num": "12",
+      "id": "morph-player",
+      "name": "モーフ・プレイヤー",
+      "en": "Morph Player",
+      "category": "操作",
+      "stage": "dark",
+      "states": [
+        "play",
+        "pause"
+      ],
+      "colors": [
+        "chrome",
+        "cobalt2",
+        "lime"
+      ],
+      "files": [
+        "svg/12-morph-player--a.svg",
+        "svg/12-morph-player--b.svg"
+      ]
+    },
+    {
+      "num": "13",
+      "id": "magnet-dock",
+      "name": "マグネット・ドック",
+      "en": "Magnet Dock",
+      "category": "ナビゲーション",
+      "stage": "dark",
+      "states": [
+        "rest",
+        "hover + lift"
+      ],
+      "colors": [
+        "glass",
+        "cobalt2",
+        "orange",
+        "lime"
+      ],
+      "files": [
+        "svg/13-magnet-dock--a.svg",
+        "svg/13-magnet-dock--b.svg"
+      ]
+    },
+    {
+      "num": "14",
+      "id": "morph-menu",
+      "name": "モーフ・メニュー",
+      "en": "Morph Menu",
+      "category": "ナビゲーション",
+      "stage": "light",
+      "states": [
+        "button",
+        "menu"
+      ],
+      "colors": [
+        "ink",
+        "paper",
+        "cobalt"
+      ],
+      "files": [
+        "svg/14-morph-menu--a.svg",
+        "svg/14-morph-menu--b.svg"
+      ]
+    },
+    {
+      "num": "15",
+      "id": "orbital-menu",
+      "name": "オービタル・メニュー",
+      "en": "Orbital Menu",
+      "category": "ナビゲーション",
+      "stage": "dark",
+      "states": [
+        "closed",
+        "open"
+      ],
+      "colors": [
+        "chrome",
+        "charcoal3",
+        "cobalt"
+      ],
+      "files": [
+        "svg/15-orbital-menu--a.svg",
+        "svg/15-orbital-menu--b.svg"
+      ]
+    },
+    {
+      "num": "16",
+      "id": "stack-browser",
+      "name": "スタック・ブラウザー",
+      "en": "Stack Browser",
+      "category": "ナビゲーション",
+      "stage": "dark",
+      "states": [
+        "stacked",
+        "swiping"
+      ],
+      "colors": [
+        "cobalt",
+        "orange",
+        "lime2",
+        "graphite"
+      ],
+      "files": [
+        "svg/16-stack-browser--a.svg",
+        "svg/16-stack-browser--b.svg"
+      ]
+    },
+    {
+      "num": "17",
+      "id": "segment-rail",
+      "name": "セグメント・レール",
+      "en": "Segment Rail",
+      "category": "ナビゲーション",
+      "stage": "light",
+      "states": [
+        "Day",
+        "moving to Year"
+      ],
+      "colors": [
+        "paper",
+        "grey",
+        "cobalt"
+      ],
+      "files": [
+        "svg/17-segment-rail--a.svg",
+        "svg/17-segment-rail--b.svg"
+      ]
+    },
+    {
+      "num": "18",
+      "id": "context-toolbar",
+      "name": "コンテキスト・ツールバー",
+      "en": "Context Toolbar",
+      "category": "ナビゲーション",
+      "stage": "dark",
+      "states": [
+        "collapsed",
+        "expanded"
+      ],
+      "colors": [
+        "chrome",
+        "charcoal2",
+        "cobalt"
+      ],
+      "files": [
+        "svg/18-context-toolbar--a.svg",
+        "svg/18-context-toolbar--b.svg"
+      ]
+    },
+    {
+      "num": "19",
+      "id": "dot-chart",
+      "name": "ドット・チャート",
+      "en": "Dot Chart",
+      "category": "情報表示",
+      "stage": "light",
+      "states": [
+        "rest",
+        "hover column"
+      ],
+      "colors": [
+        "ink",
+        "cobalt",
+        "lime"
+      ],
+      "files": [
+        "svg/19-dot-chart--a.svg",
+        "svg/19-dot-chart--b.svg"
+      ]
+    },
+    {
+      "num": "20",
+      "id": "spectrum-mixer",
+      "name": "スペクトラム・ミキサー",
+      "en": "Spectrum Mixer",
+      "category": "情報表示",
+      "stage": "dark",
+      "states": [
+        "balanced",
+        "high boosted"
+      ],
+      "colors": [
+        "cobalt2",
+        "lime",
+        "orange",
+        "chrome"
+      ],
+      "files": [
+        "svg/20-spectrum-mixer--a.svg",
+        "svg/20-spectrum-mixer--b.svg"
+      ]
+    },
+    {
+      "num": "21",
+      "id": "split-flap",
+      "name": "スプリット・フラップ",
+      "en": "Split Flap",
+      "category": "情報表示",
+      "stage": "dark",
+      "states": [
+        "0030",
+        "flipping to 0031"
+      ],
+      "colors": [
+        "charcoal3",
+        "paper"
+      ],
+      "files": [
+        "svg/21-split-flap--a.svg",
+        "svg/21-split-flap--b.svg"
+      ]
+    },
+    {
+      "num": "22",
+      "id": "radial-progress",
+      "name": "ラジアル・プログレス",
+      "en": "Radial Progress",
+      "category": "情報表示",
+      "stage": "dark",
+      "states": [
+        "64%",
+        "92%"
+      ],
+      "colors": [
+        "cobalt2",
+        "lime"
+      ],
+      "files": [
+        "svg/22-radial-progress--a.svg",
+        "svg/22-radial-progress--b.svg"
+      ]
+    },
+    {
+      "num": "23",
+      "id": "mini-calendar",
+      "name": "ミニ・カレンダー",
+      "en": "Mini Calendar",
+      "category": "情報表示",
+      "stage": "light",
+      "states": [
+        "Sep 12 selected",
+        "Sep 24 selected"
+      ],
+      "colors": [
+        "paper",
+        "cobalt",
+        "orange"
+      ],
+      "files": [
+        "svg/23-mini-calendar--a.svg",
+        "svg/23-mini-calendar--b.svg"
+      ]
+    },
+    {
+      "num": "24",
+      "id": "thermal-gauge",
+      "name": "サーマル・ゲージ",
+      "en": "Thermal Gauge",
+      "category": "情報表示",
+      "stage": "dark",
+      "states": [
+        "42° warm",
+        "90° hot"
+      ],
+      "colors": [
+        "cobalt",
+        "lime",
+        "orange"
+      ],
+      "files": [
+        "svg/24-thermal-gauge--a.svg",
+        "svg/24-thermal-gauge--b.svg"
+      ]
+    },
+    {
+      "num": "25",
+      "id": "scratch-path",
+      "name": "スクラッチ・パス",
+      "en": "Scratch Path",
+      "category": "フィードバック",
+      "stage": "light",
+      "states": [
+        "coated",
+        "scratched"
+      ],
+      "colors": [
+        "coat",
+        "ink",
+        "lime"
+      ],
+      "files": [
+        "svg/25-scratch-path--a.svg",
+        "svg/25-scratch-path--b.svg"
+      ]
+    },
+    {
+      "num": "26",
+      "id": "focus-ring",
+      "name": "フォーカス・リング",
+      "en": "Focus Ring",
+      "category": "フィードバック",
+      "stage": "dark",
+      "states": [
+        "holding 45%",
+        "confirmed"
+      ],
+      "colors": [
+        "chrome",
+        "cobalt2",
+        "lime"
+      ],
+      "files": [
+        "svg/26-focus-ring--a.svg",
+        "svg/26-focus-ring--b.svg"
+      ]
+    },
+    {
+      "num": "27",
+      "id": "sync-button",
+      "name": "シンク・ボタン",
+      "en": "Sync Button",
+      "category": "フィードバック",
+      "stage": "dark",
+      "states": [
+        "idle",
+        "done"
+      ],
+      "colors": [
+        "cobalt",
+        "charcoal2",
+        "lime"
+      ],
+      "files": [
+        "svg/27-sync-button--a.svg",
+        "svg/27-sync-button--b.svg"
+      ]
+    },
+    {
+      "num": "28",
+      "id": "stack-toast",
+      "name": "スタック・トースト",
+      "en": "Stack Toast",
+      "category": "フィードバック",
+      "stage": "light",
+      "states": [
+        "stacked",
+        "expanded"
+      ],
+      "colors": [
+        "paper",
+        "cobalt",
+        "lime2",
+        "orange"
+      ],
+      "files": [
+        "svg/28-stack-toast--a.svg",
+        "svg/28-stack-toast--b.svg"
+      ]
+    },
+    {
+      "num": "29",
+      "id": "folder-stack",
+      "name": "フォルダー・スタック",
+      "en": "Folder Stack",
+      "category": "フィードバック",
+      "stage": "light",
+      "states": [
+        "closed",
+        "open"
+      ],
+      "colors": [
+        "cobalt",
+        "paper",
+        "orange",
+        "lime2"
+      ],
+      "files": [
+        "svg/29-folder-stack--a.svg",
+        "svg/29-folder-stack--b.svg"
+      ]
+    },
+    {
+      "num": "30",
+      "id": "replay-timeline",
+      "name": "リプレイ・タイムライン",
+      "en": "Replay Timeline",
+      "category": "フィードバック",
+      "stage": "dark",
+      "states": [
+        "paused 0:00",
+        "scrubbing 0:24"
+      ],
+      "colors": [
+        "cobalt2",
+        "lime",
+        "chrome"
+      ],
+      "files": [
+        "svg/30-replay-timeline--a.svg",
+        "svg/30-replay-timeline--b.svg"
+      ]
+    }
+  ]
+}
